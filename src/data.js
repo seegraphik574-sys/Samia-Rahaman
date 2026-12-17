@@ -1,6 +1,6 @@
 // Edit your content here. Images live in public/assets/
-// Portrait: copy your photo to public/assets/portrait.jpg, then change the line below.
-export const portrait = './assets/portrait-placeholder.svg'
+// Portrait: replace public/assets/portrait.jpg to change the photo.
+export const portrait = './assets/portrait.jpg'
 
 export const categories = ['All','Social Media Design','Logo Design','Business Card','Branding']
 export const projects = [

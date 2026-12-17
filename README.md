@@ -8,11 +8,8 @@ Install Node.js 20 or newer, open this folder in a terminal, then:
 
 Open the address shown (usually http://localhost:5173).
 
-## Add your portrait
-1. Copy your original photo to `public/assets/portrait.jpg`.
-2. In `src/data.js` set `portrait = './assets/portrait.jpg'`.
-
-The site only frames and crops it (4:5, aligned to the top). Your face is not edited.
+## Portrait
+Your photo is at `public/assets/portrait.jpg`. The background is replaced with soft mint and the image is cropped to 4:5. Your face and hijab are not edited.
 
 ## Add your projects
 Put images in `public/assets/`, then edit `title`, `category` and `image` in `src/data.js`.
